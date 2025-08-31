@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MI NOMBRE</title>
+    <style>
+        body {
+            background-color: lightblue; 
+            font-family: Arial;
+            color: darkblue;
+        }
+        h1 {
+            border: 2px solid blue;
+            font-size: 28px;
+        }
+        h2 {
+            font-size: 25px;
+        }
+        a {
+            color: red;
+            text-decoration: underline;
+            text-decoration-color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>Página web acerca de la dependencia tecnológica</h1>
+    <h2>La dependencia tecnológica es... <br>
+    un comportamiento compulsivo y constante de usar dispositivos tecnológicos</h2>
+
+    <ul>
+        <li>Sientes ansiedad cuando no usas dispositivos.</li>
+        <li>Te irritas con facilidad si no tienes acceso.</li>
+        <li>Te cuesta dormir por el uso excesivo.</li>
+        <li>Te sientes cansado constantemente.</li>
+        <li>Tienes dolores en cuello, ojos o manos.</li>
+    </ul>
+
+    <a href="https://youtube.com/shorts/K0jye6RC3TU?si=5noDrZlQrmw8RCv6">
+        Otra página...
+    </a>
+
+    <form>
+        <label>Nombre:</label>
+        <input type="text"><br>
+
+        <label>Correo Electrónico:</label>
+        <input type="email"><br>
+        
+        <label>Contraseña:</label>
+        <input type="password"><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
